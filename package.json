@@ -1,5 +1,5 @@
 {
-  "name": "llm-agent-orchestrator",
+  "name": "@justice8096/llm-agent-orchestrator",
   "version": "1.0.0",
   "description": "Wave-based orchestrator for multi-agent LLM pipelines with pluggable backends",
   "type": "module",
@@ -18,7 +18,7 @@
     "test": "vitest run"
   },
   "author": "Justice E. Chase",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "repository": {
     "type": "git",
     "url": "https://github.com/your-org/llm-agent-orchestrator.git"
