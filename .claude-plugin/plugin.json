@@ -1,0 +1,13 @@
+{
+  "name": "llm-agent-orchestrator",
+  "version": "1.0.0",
+  "description": "Helps Claude design a pipeline of LLM agents that runs in waves: a dependency graph, a prompt template for each agent, parallel calls, and validation of each result.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/llm-agent-orchestrator",
+  "repository": "https://github.com/justice8096/llm-agent-orchestrator",
+  "keywords": ["llm", "agents", "orchestration", "pipeline", "workflow"]
+}

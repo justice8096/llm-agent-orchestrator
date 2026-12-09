@@ -1,6 +1,6 @@
 ---
 name: llm-agent-orchestrator
-description: Set up and configure wave-based LLM agent pipelines with dependency graphs
+description: "Set up and configure wave-based LLM agent pipelines with dependency graphs"
 version: 0.1.0
 ---
 

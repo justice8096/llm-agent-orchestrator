@@ -227,4 +227,4 @@ console.log(report.json);      // Detailed JSON
 
 ## License
 
-MIT © 2026 Justice E. Chase
+CC0-1.0. See `LICENSE`.
